@@ -1,6 +1,9 @@
 package-as: DBM-Raids-WoD
 enable-nolib-creation: no
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
     DBM-Raids-WoD/DBM-Draenor: DBM-Draenor
     DBM-Raids-WoD/DBM-Raids-WoD: DBM-Raids-WoD
