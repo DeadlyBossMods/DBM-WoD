@@ -9,7 +9,7 @@ local L
 L = DBM:GetModLocalization(1128)
 
 L:SetTimerLocalization({
-	timerSweeperCD	= "След. Чистильщик арены"
+	timerSweeperCD	= "След. чистильщик арены"
 })
 
 L:SetOptionLocalization({
@@ -75,7 +75,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(1197)
 
 L:SetTimerLocalization({
-	timerNightTwistedCD	= "След. Поддавшиеся ночи"
+	timerNightTwistedCD	= "След. поддавшиеся ночи"
 })
 
 L:SetOptionLocalization({
@@ -235,7 +235,7 @@ L:SetGeneralLocalization({
 L = DBM:GetModLocalization(1426)
 
 L:SetTimerLocalization({
-	timerSiegeVehicleCD	= "След. Осад. машина %s",
+	timerSiegeVehicleCD	= "След. осад. машина %s",
 })
 
 L:SetOptionLocalization({
@@ -276,9 +276,9 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(1372)
 
 L:SetTimerLocalization({
-	SoDDPS2		= "След. Тени (%s)",
-	SoDTank2	= "След. Тени (%s)",
-	SoDHealer2	= "След. Тени (%s)"
+	SoDDPS2		= "След. тени (%s)",
+	SoDTank2	= "След. тени (%s)",
+	SoDHealer2	= "След. тени (%s)"
 })
 
 L:SetOptionLocalization({
